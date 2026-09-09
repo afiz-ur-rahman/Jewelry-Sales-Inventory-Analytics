@@ -1,0 +1,12 @@
+pizza_name_id,pizza_ingredients,Items_Qty_In_Grams
+1,Dough,300
+1,Tomato Sauce,100
+1,Mozzarella,200
+2,Dough,300
+2,Tomato Sauce,100
+2,Mozzarella,150
+2,Pepperoni,50
+3,Dough,300
+3,Tomato Sauce,100
+3,Mozzarella,200
+3,Mushrooms,75
